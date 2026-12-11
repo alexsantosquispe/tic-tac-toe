@@ -130,18 +130,9 @@ Play a fully functional **3×3 Tic-Tac-Toe** game with a modern, responsive, and
 ### Prerequisites
 
 - **Node.js 18+** (LTS recommended)
-- **pnpm 8+** (preferred package manager)
 - Modern web browser with ES2020+ support
 
 ### Installation
-
-Using pnpm (recommended):
-
-```bash
-pnpm install
-```
-
-Using npm:
 
 ```bash
 npm install
@@ -150,7 +141,7 @@ npm install
 ### Run in Development
 
 ```bash
-pnpm dev
+npm run dev
 ```
 
 Then open the URL shown in your terminal (typically http://localhost:5173).
@@ -158,7 +149,7 @@ Then open the URL shown in your terminal (typically http://localhost:5173).
 ### Build for Production
 
 ```bash
-pnpm build
+npm run build
 ```
 
 The output will be in `dist/`.
@@ -166,7 +157,7 @@ The output will be in `dist/`.
 ### Preview Production Build
 
 ```bash
-pnpm preview
+npm run preview
 ```
 
 ### Testing
@@ -174,19 +165,19 @@ pnpm preview
 Run the test suite:
 
 ```bash
-pnpm test
+npm run test
 ```
 
 Run tests with coverage:
 
 ```bash
-pnpm test:coverage
+npm run test:coverage
 ```
 
 Update test snapshots:
 
 ```bash
-pnpm test:update
+npm run test:update
 ```
 
 ### Code Quality
@@ -194,25 +185,25 @@ pnpm test:update
 Lint the codebase:
 
 ```bash
-pnpm lint
+npm run lint
 ```
 
 Fix linting issues automatically:
 
 ```bash
-pnpm lint:fix
+npm run lint:fix
 ```
 
 Check code formatting:
 
 ```bash
-pnpm format:check
+npm run format:check
 ```
 
 Format code automatically:
 
 ```bash
-pnpm format:fix
+npm run format:fix
 ```
 
 ## Game Rules
@@ -294,18 +285,6 @@ Contributions are welcome!
 - Describe the feature and its use case
 - Consider the project's scope and accessibility requirements
 - Check existing issues to avoid duplicates
-
-### 🔧 Development Setup
-
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/amazing-feature`
-3. Install dependencies: `pnpm install`
-4. Make your changes
-5. Run tests: `pnpm test`
-6. Check code quality: `pnpm lint && pnpm format:check`
-7. Commit your changes: `git commit -m 'Add amazing feature'`
-8. Push to the branch: `git push origin feature/amazing-feature`
-9. Open a Pull Request
 
 ### 📋 Development Guidelines
 

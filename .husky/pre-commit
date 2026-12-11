@@ -14,19 +14,19 @@ echo "🔍 Running pre-commit checks..."
 # 1. Type check
 echo "⏳ Checking TypeScript types..."
 CURRENT_STEP="typecheck"
-pnpm run typecheck
+npm run typecheck
 CURRENT_STEP=""
 
 # 2. Linter and formatter
 echo "🎨 Running ESLint and Prettier (lint-staged)..."
 CURRENT_STEP="lint-staged"
-pnpm exec lint-staged
+npm exec -- lint-staged
 CURRENT_STEP=""
 
 # 3. Tests
 echo "🧪 Running tests..."
 CURRENT_STEP="tests"
-pnpm exec jest
+npm exec -- jest
 CURRENT_STEP=""
 
 echo ""
