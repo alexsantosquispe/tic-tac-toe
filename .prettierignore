@@ -4,6 +4,6 @@ coverage
 
 node_modules
 dist
-pnpm-lock.yaml
+package-lock.json
 .env
 README.md
