@@ -13,12 +13,12 @@ echo "🔍 Running pre-push checks..."
 
 echo "🧪 Running test coverage..."
 CURRENT_STEP="coverage"
-pnpm test:coverage
+npm run test:coverage
 CURRENT_STEP=""
 
 echo "🏗️ Verifying build..."
 CURRENT_STEP="build"
-pnpm run build
+npm run build
 CURRENT_STEP=""
 
 echo "✅ Pre-push checks passed successfully!"
